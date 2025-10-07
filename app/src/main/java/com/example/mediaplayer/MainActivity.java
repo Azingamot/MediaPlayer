@@ -9,6 +9,7 @@ import android.os.Environment;
 import android.provider.MediaStore;
 import android.util.Log;
 import android.view.View;
+import android.widget.Button;
 import android.widget.CompoundButton;
 import android.widget.Switch;
 
@@ -131,13 +132,17 @@ public class MainActivity extends AppCompatActivity implements MediaPlayer.OnPre
         int id = view.getId();
         if (id == R.id.pauseButton)
         {
+            Button pauseButton =  (Button)findViewById(R.id.pauseButton);
             if (mediaPlayer.isPlaying())
+            {
                 mediaPlayer.pause();
-        }
-        else if (id == R.id.resumeButton)
-        {
-            if (!mediaPlayer.isPlaying())
+                pauseButton.setText(R.string.pause);
+            }
+            else
+            {
                 mediaPlayer.start();
+                pauseButton.setText(R.string.resume);
+            }
         }
         else if (id == R.id.stopButton)
         {
