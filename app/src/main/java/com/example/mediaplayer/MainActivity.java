@@ -24,8 +24,8 @@ import java.io.IOException;
 public class MainActivity extends AppCompatActivity implements MediaPlayer.OnPreparedListener,
         MediaPlayer.OnCompletionListener {
     private final String LOG_TAG = "myLogs";
-    private final String DATA_HTTP = "https://my.mail.ru//music/songs/все-хиты-вау-ва-5ff0111669cd0d4fe0c571f5128600bf";
-    private final String DATA_STREAM = "https://my.mail.ru//music/songs/все-хиты-вау-ва-5ff0111669cd0d4fe0c571f5128600bf";
+    private final String DATA_HTTP = "https://developer.mozilla.org//shared-assets/audio/t-rex-roar.mp3";
+    private final String DATA_STREAM = "https://developer.mozilla.org//shared-assets/audio/t-rex-roar.mp3";
     private final String DATA_SD = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC)
             + "music.mp3";
     private final Uri DATA_URI = ContentUris.withAppendedId(MediaStore.Audio.Media.EXTERNAL_CONTENT_URI, 13359);
